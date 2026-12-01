@@ -1,4 +1,4 @@
-## 👋 Hi, I'm Brian Gaines!
+## 👋 Hi, I'm Brian!
 
 [![Website](https://img.shields.io/badge/Website-14B8A6?style=for-the-badge&logo=Google-chrome&logoColor=white)](https://briangaines.com) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brian-portfoliosite@blurcompany.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/briangaines)
 
